@@ -20,7 +20,7 @@ your default browser will open with a new tab containing the user interface (thi
 
 ![Screenshot](https://dl.dropboxusercontent.com/u/7538688/Don%27t%20delete%2C%20used%20in%20wikis%20etc/Screen%20Shot%202016-10-04%20at%2019.53.03.png)
 
-Inside the Python console you can execute single cells pressing **shift+enter**. To create new cells or perform other operations to the notebook you can visualize the console header pressing **ctrl - `**.
+Inside the Python console you can execute single cells pressing **shift+enter**. To create new cells or perform other operations on the Jupyter notebook you can visualise the console header pressing **ctrl - `**.
 
 To use from your terminal, once you started ./NEURON-UI type the following:
 
