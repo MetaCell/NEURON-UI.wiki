@@ -4,7 +4,7 @@
 
 The user interface is created through Python calls. Geppetto makes available some primitive controls like Buttons, Textboxes, Panels, etc. We'll be working in the future to extend what controls and widgets will be available.
 
-All the controls and widgets built by Geppetto are kept in synch between the browser and Python.
+All the controls and widgets built by Geppetto are kept in sync between the browser and Python.
 
 All the Python relevant scripts can be found here https://github.com/MetaCell/NEURON-UI/tree/master/libs.
 As an example [this](https://github.com/MetaCell/NEURON-UI/blob/master/libs/RunControl.py.) is for instance the Python code responsible for creating the RunControl panel. 
@@ -27,3 +27,6 @@ To use from your terminal, once you started ./NEURON-UI type the following:
 > jupyter console --existing
 
 You will be able to execute there any commands that you would execute in your browser.
+
+See below a diagram explaining the Geppetto extension for Jupyter:
+![Diagram](https://dl.dropboxusercontent.com/u/3398696/GeppettoJupyterArchitecture.png)
