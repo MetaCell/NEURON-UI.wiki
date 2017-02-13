@@ -1,6 +1,6 @@
 To create a new panel, simply import the `neuron_utils` library that ships with GeppetoJupiter and make use of neuron_utils utility functions to create panel elements, the panel itself and add thepanel elements to the panel. 
 
-An example of this in action can be seen on [run_control.py](https://github.com/MetaCell/NEURON-UI/blob/development/libs/run_control.py).
+Examples of this in action can be seen on [run_control.py](https://github.com/MetaCell/NEURON-UI/blob/development/libs/run_control.py), [cell_builder.py](https://github.com/MetaCell/NEURON-UI/blob/development/libs/cell_builder.py) and [point_process.py](https://github.com/MetaCell/NEURON-UI/blob/development/libs/point_process.py).
 
 Panel elements can be buttons, input and text fields, and can be configured to execute NEURON commands in response to user actions. 
 
@@ -22,4 +22,4 @@ A panel can then be initialized with panel items in the following way:
 
 `self.runControlPanel.display()`
 
-Please refer to [run_control.py](https://github.com/MetaCell/NEURON-UI/blob/development/libs/run_control.py) for a self-contained meaningful example.
+Please refer to [run_control.py](https://github.com/MetaCell/NEURON-UI/blob/development/libs/run_control.py), [cell_builder.py](https://github.com/MetaCell/NEURON-UI/blob/development/libs/cell_builder.py) and [point_process.py](https://github.com/MetaCell/NEURON-UI/blob/development/libs/point_process.py) for self-contained meaningful examples.
