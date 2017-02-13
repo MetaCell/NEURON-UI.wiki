@@ -14,7 +14,7 @@ Alternatively the event handler can be passed via init parameters in the followi
 
 `singleStepButton = neuron_utils.add_button('Single Step', execute_neuron_command, extraData={'commands': ['h.steprun()']})`
 
-In the code above execute_neuron_command is a custom defined callback handler in charge of running commands upon user events (default user event for buttons is of course the click event), see [run_control.py](https://github.com/MetaCell/NEURON-UI/blob/development/libs/run_control.py) for an implementation example.
+In the code above `execute_neuron_command` is a custom defined callback handler in charge of running commands upon user events (default user event for buttons is of course the click event), see [run_control.py](https://github.com/MetaCell/NEURON-UI/blob/development/libs/run_control.py) for an implementation example.
 
 A panel can then be initialized with panel items in the following way:
 
