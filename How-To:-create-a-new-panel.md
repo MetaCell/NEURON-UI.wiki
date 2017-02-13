@@ -4,7 +4,7 @@ Examples of this in action can be seen on [run_control.py](https://github.com/Me
 
 Panel elements can be buttons, text and dropdown fields, and can be configured to execute NEURON commands in response to user actions. 
 
-A basic example of how to create a simple button with neuron_util and associating an action to the click event is shown below:
+A basic example of how to create a simple button with `neuron_util` and associate an action to the click event is shown below:
 
 `stopButton = neuron_utils.add_button('Stop')`
 
