@@ -23,15 +23,16 @@ A panel can then be initialized with panel items in the following way:
 `self.runControlPanel.display()`
 
 Remember to specify as well what should be done when the panel is closed by creating a close method and link it with the panel:
-`self.runControlPanel.on_close(self.close)`
+```
+self.runControlPanel.on_close(self.close)
 
-`def close(self, component, args):`
-        `# Close Jupyter object`
-        `self.runControlPanel.close()`
-        `del self.runControlPanel`
+def close(self, component, args):
+        # Close Jupyter object
+        self.runControlPanel.close()
+        del self.runControlPanel
 
-        `# Destroy this class`
-        `RunControl.delete()`
-
+        # Destroy this class
+        RunControl.delete()
+```
 
 Please refer to [run_control.py](https://github.com/MetaCell/NEURON-UI/blob/development/libs/run_control.py), [cell_builder.py](https://github.com/MetaCell/NEURON-UI/blob/development/libs/cell_builder.py) and [point_process.py](https://github.com/MetaCell/NEURON-UI/blob/development/libs/point_process.py) for self-contained meaningful examples.
