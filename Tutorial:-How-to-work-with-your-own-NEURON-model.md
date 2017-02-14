@@ -77,7 +77,7 @@ which publishes the morphology of the model.
 
 ![](https://dl.dropboxusercontent.com/u/7538688/Don%27t%20delete%2C%20used%20in%20wikis%20etc/sampleModel.png)
 
-If you want to push it further and make your model easily available from the UI you can just add it to a new Panel:
+If you want to push it further and make your model easily available from the UI you can just add it to the [Models panel](https://github.com/MetaCell/NEURON-UI/blob/master/libs/sample_models.py):
 
         self.items.append(neuron_utils.add_button('My Model',
                                                   self.loadModule, extraData={'module': 'simple_cell', 'model':'SimpleCell'}))
