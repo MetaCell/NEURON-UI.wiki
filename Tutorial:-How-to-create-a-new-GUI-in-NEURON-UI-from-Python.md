@@ -57,6 +57,6 @@ def close(self, component, args):
         RunControl.delete()
 ```
 
-If this 
+If this GUI can only be opened once, remember to add the `@Singleton` annotation at the top of the file
 
 Please refer to [run_control.py](https://github.com/MetaCell/NEURON-UI/blob/development/libs/run_control.py), [cell_builder.py](https://github.com/MetaCell/NEURON-UI/blob/development/libs/cell_builder.py) and [point_process.py](https://github.com/MetaCell/NEURON-UI/blob/development/libs/point_process.py) for self-contained meaningful examples.
