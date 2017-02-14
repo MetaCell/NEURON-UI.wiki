@@ -34,7 +34,7 @@ self.plotWidget = G.plotVariable('Plot', ['SimpleCell.v_vec_dend', 'SimpleCell.v
 self.popupWidget = G.popupVariable('Popup', ['Just a message'])
 ``` 
 
-Note that to be able to plot a variable, the variable has to be created in advance using the createStateVariable API (see [related tutorial](https://github.com/MetaCell/NEURON-UI/wiki/Tutorial:-How-to-create-a-new-GUI-in-NEURON-UI-from-Python) on how to work with your own model):
+Note that to be able to plot a variable, the variable has to be created in advance using the createStateVariable API (see [related tutorial](https://github.com/MetaCell/NEURON-UI/wiki/Tutorial:-How-to-work-with-your-own-NEURON-model) on how to work with your own model):
 
 ``` 
 neuron_utils.createStateVariable(id='time', name='time',
