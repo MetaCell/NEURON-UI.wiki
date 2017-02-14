@@ -9,7 +9,7 @@ Let's have a look at the [Multi-compartment Hodgkin-Huxley model](https://github
 
 The first line uses the neuron_utils to make the UI aware of a new project called Simple Cell. This is a simple wrapper around the model used by the UI to group the NEURON code that will follow into a single container.
 
-The follow up is traditional NEURON code:
+What follows in the file is traditional NEURON code:
 
         self.soma = h.Section(name='soma')
         self.dend = h.Section(name='dend')
