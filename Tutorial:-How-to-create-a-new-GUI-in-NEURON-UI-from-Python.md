@@ -28,13 +28,14 @@ A panel can then be initialized with panel items in the following way:
 To add a widget a new library needs to be imported:
 `from geppettoJupyter.geppetto_comm import GeppettoCoreAPI as G`
 
-Currently, only plot and popup widgets are accessible and they can be initialized this way:
+Currently, only plot and popup widgets are accessible and they can be initialized in this way:
 ``` 
 self.plotWidget = G.plotVariable('Plot', ['SimpleCell.v_vec_dend', 'SimpleCell.v_vec_soma'])
 self.popupWidget = G.popupVariable('Popup', ['Just a message'])
 ``` 
 
-Note that to plot a variable, this has to be created in advance using something along these lines:
+Note that to be able to plot a variable, the variable has to be created in advance using the createStateVariable API (see [related tutorial](https://github.com/MetaCell/NEURON-UI/wiki/Tutorial:-How-to-create-a-new-GUI-in-NEURON-UI-from-Python) on how to work with your own model):
+
 ``` 
 neuron_utils.createStateVariable(id='time', name='time',
                               units='ms', python_variable={"record_variable": self.t_vec,
@@ -57,6 +58,6 @@ def close(self, component, args):
         RunControl.delete()
 ```
 
-If this GUI can only be opened once, remember to add the `@Singleton` annotation at the top of the file
+If there can be only one instance of the panel on the screen you can add the `@Singleton` annotation at the top of the file.
 
 Please refer to [run_control.py](https://github.com/MetaCell/NEURON-UI/blob/development/libs/run_control.py), [cell_builder.py](https://github.com/MetaCell/NEURON-UI/blob/development/libs/cell_builder.py) and [point_process.py](https://github.com/MetaCell/NEURON-UI/blob/development/libs/point_process.py) for self-contained meaningful examples.
