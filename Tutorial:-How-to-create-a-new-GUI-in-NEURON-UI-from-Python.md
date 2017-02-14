@@ -17,6 +17,8 @@ Alternatively the event handler can be passed via init parameters in the followi
 
 In the code above `execute_neuron_command` is a custom defined callback handler in charge of running commands upon user events (default user event for buttons is of course the click event), see [run_control.py](https://github.com/MetaCell/NEURON-UI/blob/development/libs/run_control.py) for an implementation example.
 
+A panel can also be embedded in another panel A wide range of properties, such as position, dimensions and layout, can be configured in a panel. By default, panel displays element in a column layout although direction can be set to row layout.
+
 ### Displaying the panel/s
 A panel can then be initialized with panel items in the following way:
 
