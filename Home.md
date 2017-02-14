@@ -18,11 +18,8 @@ After running
 
 your default browser will open with a new tab containing the user interface (this is the result of executing the first cell you will find in the Python console).
 
-![Screenshot](https://dl.dropboxusercontent.com/u/7538688/Don%27t%20delete%2C%20used%20in%20wikis%20etc/Screen%20Shot%202016-10-04%20at%2019.53.03.png)
 ![Screenshot]
 (https://dl.dropboxusercontent.com/u/3398696/GeppettoWiki/LandingPage.png)
-
-
 
 Inside the Python console you can execute single cells pressing **shift+enter**. To create new cells or perform other operations on the Jupyter notebook you can visualise the console header pressing **ctrl - `**.
 
