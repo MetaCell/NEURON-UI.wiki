@@ -4,7 +4,12 @@ _Note: Many of these steps are 'temporary' and will be automated in the future. 
 
 1. Install NEURON-UI **from sources** https://github.com/MetaCell/NEURON-UI (see README)
 2. Copy model folder to NEURON-UI/neuron_ui/models/ (or clone there)
-3. Make soft link of x86_64 folder in NEURON-UI  e.g. cd NEURON-UI; ln -s  neuron_ui/models/hnn/x86_64 x86_64
+3. Make soft link of x86_64 folder in NEURON-UI  
+```
+e.g. 
+cd NEURON-UI
+ln -s  neuron_ui/models/hnn/x86_64 x86_64
+```
 4. Create empty __init__.py in any other folder in path to model, so can import as package
 5. Create wrapper script in your model folder  e.g. hnn_gui.py (might already be included in repo)
 
