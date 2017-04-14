@@ -1,6 +1,57 @@
 All the models accessible from the Sample NEURON Model panel are normal NEURON models that can be found in the [Models folder](https://github.com/MetaCell/NEURON-UI/tree/master/libs/models). Few UI API commands make it possible to make the graphical environment aware of a model.
 
-Let's have a look at the [Multi-compartment Hodgkin-Huxley model](https://github.com/MetaCell/NEURON-UI/blob/master/libs/models/simple_cell.py) as an example:
+_Note: Many of these steps are 'temporary' and will be automated in the future. Please open bugs on this repo with your own suggestions for how to improve this process and NEURON-UI in general!_
+
+1. Install NEURON-UI: https://github.com/MetaCell/NEURON-UI 
+2. Copy model folder to NEURON-UI/neuron_ui/models/ (or clone there)
+3. Make soft link of x86_64 folder in NEURON-UI  e.g. cd NEURON-UI; ln -s  neuron_ui/models/hnn/x86_64 x86_64
+4. Create empty __init__.py in any other folder in path to model, so can import as package
+5. Create wrapper script in your model folder  e.g. hnn_gui.py (might already be included in repo)
+
+```
+import logging
+from neuron import h
+
+from jupyter_geppetto.geppetto_comm import GeppettoCoreAPI as G
+from neuron_ui import neuron_utils
+from neuron_ui import neuron_geometries_utils
+
+class M1net:
+
+    def __init__(self):
+        logging.debug('Loading M1net')
+        neuron_utils.createProject(name='M1net')
+ import init	
+
+        self.t_vec = h.Vector()
+        self.t_vec.record(h._ref_t)
+        neuron_utils.createStateVariable(id='time', name='time',
+                          units='ms', python_variable={"record_variable": self.t_vec,
+                                                           "segment": None})
+
+        neuron_geometries_utils.extractGeometries()
+
+        logging.debug('M1net loaded')
+```
+6. Launch ./NEURON-UI
+7. In Python console run (type then shift+enter as in Jupyter notebook):
+```
+import os
+os.chdir('neuron_ui/models/hnn')
+import hnn_gui
+net=hnn_gui.HNN()
+```
+8. To show 3D point diameters run in Javascript console: 
+```
+HNN.setGeometryType("cylinders")
+```
+
+Video on how to use NEURON-UI (run sim, add IClamp, plot V, …)[Video on how to use NEURON-UI (run sim, add IClamp, plot V, …)](https://www.youtube.com/watch?v=CjoA3lTa25I )
+
+
+### Detailed API explanation
+
+Let's have a look at the [Multi-compartment Hodgkin-Huxley model](https://github.com/MetaCell/NEURON-UI/blob/master/libs/models/simple_cell.py) which is shipped with NEURON-UI as an example:
 
 `class SimpleCell:`
 
