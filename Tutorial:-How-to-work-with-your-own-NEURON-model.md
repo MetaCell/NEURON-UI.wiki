@@ -26,7 +26,7 @@ class M1net:
     def __init__(self):
         logging.debug('Loading M1net')
         neuron_utils.createProject(name='M1net')
- import init	
+        import init	
 
         self.t_vec = h.Vector()
         self.t_vec.record(h._ref_t)
