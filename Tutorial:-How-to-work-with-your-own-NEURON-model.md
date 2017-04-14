@@ -2,7 +2,7 @@ All the models accessible from the Sample NEURON Model panel are normal NEURON m
 
 _Note: Many of these steps are 'temporary' and will be automated in the future. Please open bugs on this repo with your own suggestions for how to improve this process and NEURON-UI in general!_
 
-1. Install NEURON-UI: https://github.com/MetaCell/NEURON-UI 
+1. Install NEURON-UI: https://github.com/MetaCell/NEURON-UI (see README)
 2. Copy model folder to NEURON-UI/neuron_ui/models/ (or clone there)
 3. Make soft link of x86_64 folder in NEURON-UI  e.g. cd NEURON-UI; ln -s  neuron_ui/models/hnn/x86_64 x86_64
 4. Create empty __init__.py in any other folder in path to model, so can import as package
@@ -46,7 +46,7 @@ net=hnn_gui.HNN()
 HNN.setGeometryType("cylinders")
 ```
 
-Video on how to use NEURON-UI (run sim, add IClamp, plot V, …)[Video on how to use NEURON-UI (run sim, add IClamp, plot V, …)](https://www.youtube.com/watch?v=CjoA3lTa25I )
+[Video on how to use NEURON-UI (run sim, add IClamp, plot V, …)](https://www.youtube.com/watch?v=CjoA3lTa25I )
 
 
 ### Detailed API explanation
