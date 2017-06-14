@@ -29,4 +29,4 @@ To use the UI from your terminal, once you have started ./NEURON-UI, type the fo
 You will be able to execute there any commands that you would execute in your browser.
 
 See below a diagram explaining the Geppetto extension for Jupyter:
-![Diagram](https://dl.dropboxusercontent.com/u/3398696/GeppettoJupyterArchitecture.png)
+![Diagram](https://www.dropbox.com/s/ofxp48azy3u2nw0/GeppettoJupyterArchitecture.png?dl=0)
